@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Wise Quotes</string>
+
+    //Admob
+    <string name="Admob_App_Id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="Admob_Banner_Id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="Admob_Interstitial_Id">ca-app-pub-3940256099942544/1033173712</string>
+
+    <string name="more_apps_url">https://play.google.com/store/apps/developer?id=Maru developers</string>
+</resources>

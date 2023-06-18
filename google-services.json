@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "139381139525",
+    "project_id": "quotes-app-cdeec",
+    "storage_bucket": "quotes-app-cdeec.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139381139525:android:39ee9614016611f4905b2c",
+        "android_client_info": {
+          "package_name": "com.codespear.wisequotes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "139381139525-upfis739p1foa67nnsummtp1p2cehmbv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByQEdIloLIhpVvh3CKeoM7p3_AUVhaTAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "139381139525-upfis739p1foa67nnsummtp1p2cehmbv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
